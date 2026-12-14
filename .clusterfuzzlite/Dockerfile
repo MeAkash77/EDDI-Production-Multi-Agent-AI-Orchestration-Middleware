@@ -1,4 +1,4 @@
-FROM gcr.io/oss-fuzz-base/base-builder-jvm@sha256:5e6c5595cb4421b1cc3b71005aaaf5392f35df5dce402f1ef109c6c1b19428b5
+FROM gcr.io/oss-fuzz-base/base-builder-jvm@sha256:116354cde87292709f294b38d43e3de3218852884a209d112155c61b846005e4
 
 # No Maven or JDK 25 needed — build.sh compiles only the 3 vendored
 # utility classes with javac. JDK version is auto-detected (17 or 21).
